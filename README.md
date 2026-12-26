@@ -30,6 +30,7 @@ Security Leader · Cloud Security · Vulnerability Research · Governance · AI 
 | [CVE-2026-129304](https://www.cve.org/CVERecord?id=CVE-2026-129304) | guard-core | An unvalidated forwarded IP header affects Redis key matching | [GHSA-gm9r-hvc9-96gv](https://github.com/Guard-Core/guard-core/security/advisories/GHSA-gm9r-hvc9-96gv) |
 | [CVE-2026-129307](https://www.cve.org/CVERecord?id=CVE-2026-129307) | eml_parser | Excessive regex backtracking in `Received` header parsing causes denial of service | [GHSA-m4g8-47f9-h588](https://github.com/GOVCERT-LU/eml_parser/security/advisories/GHSA-m4g8-47f9-h588) |
 | [CVE-2026-134026](https://www.cve.org/CVERecord?id=CVE-2026-134026) | liquidpy | Server side template injection and sandbox escape allow arbitrary code execution | [GHSA-2jj6-v3xw-49w3](https://github.com/pwwang/liquidpy/security/advisories/GHSA-2jj6-v3xw-49w3) |
+| [CVE-2026-142609](https://www.cve.org/CVERecord?id=CVE-2026-142609) | python-dotenv | Shell command injection via unescaped variable names in `dotenv list` | [GHSA-3f4c-pq79-c39p](https://github.com/theskumar/python-dotenv/security/advisories/GHSA-3f4c-pq79-c39p) |
 
 ### Additional Security Advisories
 
